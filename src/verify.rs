@@ -813,10 +813,7 @@ fn validate_instruction_pools(
                 }
                 if op == 0x23 && dex.type_descriptor(idx).unwrap().first() != Some(&u16::from(b'['))
                 {
-                    return Err(Error::verify(
-                        "E1081",
-                        "new-array type must be array",
-                    ));
+                    return Err(Error::verify("E1081", "new-array type must be array"));
                 }
             }
             0x24 | 0x25 => {

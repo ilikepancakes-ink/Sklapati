@@ -143,7 +143,7 @@ Unit tests include a pure-Rust DEX builder, a Dalvik interpreter, **800 randomiz
 Run the full Android toolchain and differential execution suite:
 
 ```bash
-./scripts/run_android_e2e.sh
+bash scripts/run_android_e2e.sh
 ```
 
 The script auto-downloads cached SDK build-tools 34, `android.jar`, ECJ (if `javac` is absent), and `dex-tools` into `~/.cache/sklapati-e2e` (override with `SKLAPATI_E2E_CACHE`) and verifies:
