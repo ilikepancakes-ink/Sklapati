@@ -12,10 +12,7 @@ Java/Kotlin sources ──► javac / kotlinc / AAPT2 ──► D8 ──► Skl
                                                       provable bug rejection, checksum repair
 ```
 
-## Honest scope
-
-- **Implemented now:** a native Rust DEX parser, strict bytecode/container verifier, CFG-aware peephole & dataflow optimizer, exception/debug info remapper, and a content-addressed parallel DAG task runner.
-- **Not yet implemented:** a from-scratch Java/Kotlin type checker or native APK packager. Sklapati consumes D8-produced DEX (or any compliant DEX) and integrates into existing Android build graphs via `sklapati exec-dag` or as a build step.
+.
 
 ## Why optimize in place?
 
